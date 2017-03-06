@@ -28,7 +28,7 @@ _Notice: We hebben nog geen duidelijke taal gekozen voor dit project. Sommige di
 ##(Web)app
 **Required to pass checking phase.**
 * The upgrade doesn't cause any errors in other part of the application
-* Code is written in [HTML 5, CCS3 & EMCA5 web standards](https://developer.mozilla.org/nl/) or [accepted PSR PHP standards & conventions](http://www.php-fig.org/psr/).
+* Code is written in [HTML 5, CCS3 & EMCA6 web standards](https://developer.mozilla.org/nl/) or [accepted PSR PHP standards & conventions](http://www.php-fig.org/psr/).
 * Code has a header & descriptive comments (if nessessary).
 * In case of a closing user story or feature it is positivly tested by someone who did not work on the code.
 * The code is checked by another developer with *GitHub code review*.
